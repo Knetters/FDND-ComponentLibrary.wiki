@@ -59,3 +59,5 @@ const crs = new L.Proj.CRS('EPSG:28992', '+proj=sterea +lat_0=52.15616055555555 
 const projectedCoordinates = [141687.4137572499, 452976.41199884575];
 const marker = L.marker(projectedCoordinates).addTo(map);
 ```
+
+Dit is een goeie manier om de coördinaten om te zetten zodat we de Leaflet.js map gewoon kunnen gebruiken. Zo blijf de website consistent en kunnen we verder werken in onderdelen waar we al kennis van hebben. 
