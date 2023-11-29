@@ -1,4 +1,4 @@
-## Kanzenkaart
+## Kansenkaart
 
 Afgelopen sprint review hebben we het gehad over het maken van een nieuwe kaart voor SPATwater. Dit zou een ander kaart zijn dan die voor de projecten op de website. Het idee was nog een beetje vaag maar het was aan ons om hier iets op te verzinnen. We hebben een [bestand met geojson](https://raw.githubusercontent.com/Knetters/FDND-ComponentLibrary/main/static/data/Bodem_Bunnik.geojson) data ontvangen waarin cordinaten, maten en allerlei andere data in staat.
 
