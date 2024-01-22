@@ -4,4 +4,4 @@ Afgelopen sprint review hebben we het gehad over het maken van een nieuwe kaart 
 
 We vonden het nog niet helemaal duidelijk dus besloten we Mees te vragen wat de data nu precies is: 
 
-![image](https://github.com/Knetters/FDND-ComponentLibrary/assets/60781257/752affa7-412d-4f80-8a96-4a460d1259f7)
+![Screenshot 2024-01-22 at 10 41 45](https://github.com/Knetters/FDND-ComponentLibrary/assets/60781257/0f5d08f3-e574-4df5-8aa7-58da3ea6166e)
